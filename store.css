@@ -1,0 +1,214 @@
+.city-block {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    background: #f9f9f9;
+    width: 70%;
+    display: block;
+    margin: 0 auto 40px;
+}
+
+.city-name {
+    background: linear-gradient(135deg, #c9c4bf, #b8b2ac);
+    color: #2b2b2b;
+    padding: 14px 24px;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border-radius: 8px 8px 0 0;
+}
+
+.store-box {
+    background-color: #ffffff;
+    padding: 18px 22px;
+    margin-bottom: 14px;
+
+    border-radius: 10px;
+    border: 1px solid #e0e0e0;
+
+    transition: all 0.25s ease;
+}
+
+.store-box:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.store-name {
+    font-weight: 700;
+    font-size: 18px;
+    margin-bottom: 6px;
+    color: #222;
+}
+
+.store-info {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.info-item {
+    display: flex;
+    gap: 8px;
+    line-height: 1.6;
+    margin-bottom: 6px;
+    color: #555;
+}
+
+.info-item::before {
+    width: 18px;
+    text-align: center;
+}
+
+.address::before {
+    content: "📍";
+}
+
+.phone::before {
+    content: "📞";
+}
+
+.time::before {
+    content: "⏰";
+}
+
+.banner-store {
+    width: 100%;
+    height: 100%;
+
+    background-image: url("img/GC-Web-1900x335.jpg");
+    background-size: cover;
+    /* ảnh phủ kín */
+    background-position: center;
+    /* căn giữa */
+    /* background-repeat: no-repeat; */
+    z-index: 1;
+
+
+
+    position: absolute;
+}
+
+.hero-store {
+    min-height: 90vh;
+    width: 100%;
+    position: relative;
+}
+
+.hero-store::after {
+    background-color: rgba(0, 0, 0, 0.4);
+    position: absolute;
+    z-index: 1;
+    content: "";
+    width: 100%;
+    height: 100%;
+}
+
+.hero-store-text {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    /* text-align: center; */
+    /* position: relative; */
+    padding-left: 10%;
+    position: absolute;
+    z-index: 2;
+
+
+    animation: left_to_right 1s ease;
+}
+
+.hero-store-text h1 {
+    color: #ffffff;
+    font-weight: 500;
+    font-size: 2rem;
+    line-height: 3rem;
+    font-family: 'My Soul', cursive;
+    letter-spacing: 0.2rem;
+
+    animation: left_to_right 1s ease;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.hero-store-text h2 {
+    color: #c9a24d;
+    font-weight: 500;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-family: 'My Soul', cursive;
+    letter-spacing: 0.2rem;
+
+    animation: left_to_right 1s ease;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.9);
+}
+
+.timhieuthem-store {
+
+    margin: auto;
+}
+
+.buttonfindstore-store {
+    color: #2b1d18;
+    background-color: #c9a24d;
+
+
+    width: 70%;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.5rem;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    /* transition: background-color 0.25s ease, transform 0.1s ease, box-shadow 0.25s ease; */
+}
+
+@media (max-width:1200px) {
+    .buttonfindstore-store {
+        width: 90%;
+    }
+}
+
+.buttonfindstore-store:hover {
+    background-color: #b8933f;
+}
+
+.buttonfindstore-store:active {
+    background-color: #a37f2c;
+    transform: translateY(1px);
+}
+
+
+.buttonfindstore-store:focus {
+    outline: none;
+}
+
+.buttonfindstore-store:focus-visible {
+    box-shadow: 0 0 0 3px rgba(201, 162, 77, 0.45);
+}
+
+.select-store {
+    transition: 0.25s ease;
+    width: 70%;
+    padding: 0.5rem 1rem;
+}
+
+.select-store:focus {
+    background: #fffdf0;
+    border-color: #c9a24d;
+    outline: 4px solid #fffdf0;
+    outline-offset: 0;
+    box-shadow: 0 6px 18px rgba(245, 180, 0, 0.1);
+}
+
+@media (max-width:1200px) {
+    .select-store {
+        width: 90%;
+    }
+}

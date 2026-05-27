@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thực đơn Gong Cha</title>
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+</head>
+<link rel="stylesheet" href="menu.css">
+<link rel="stylesheet" href="menutable.css">
+<link rel="stylesheet" href="store.css">
+<link rel="stylesheet" href="thucdon.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<script src="https://uhchat.net/code.php?f=addb24"></script>
+
+<body style="background: linear-gradient(90deg, #fff2cd, #e6fffe);" class="font-style-my-soul">
+    <header>
+        <img src="img/logo.png" alt="" align="left" width="55px" class="user-select-none logo-gong-cha-menu">
+        <input type="checkbox" name="" id="menu-toggle">
+        <label for="menu-toggle" class="menu-button-toggle">
+            <span class="open">☰</span>
+            <span class="close">&#x2715;</span>
+        </label>
+        <div class="menu">
+            <ul>
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="gioithieu.html">Giới thiệu</a></li>
+                <li><a href="thucdon.html">Thực đơn</a></li>
+                <li><a href="tintucuudai.html">Tin tức & Ưu đãi</a></li>
+                <li><a href="store.html">Cửa hàng</a></li>
+                <li><a href="lienhe.html">Liên hệ</a></li>
+                <li><select name="" id="" class="ngon-ngu">
+                        <option value="vn_lg" selected>Tiếng Việt</option>
+                        <option value="gb_lg">Tiếng Anh</option>
+                    </select></li>
+                <li><a href="https://www.facebook.com/Vietnam.GongCha"><i
+                            class="fa-brands fa-facebook facebook-icon"></i></a></li>
+                <li><a href="https://www.instagram.com/gongchavietnam/"><i
+                            class="fa-brands fa-square-instagram instagram-icon"></i></a></li>
+                <li>
+                    <a href="login.html"><button class="btnLogin-popup">Đăng kí</button></a>
+                </li>
+            </ul>
+        </div>
+        <a href="#top" class="reload-btn">
+            <img src="img/icons8-scroll-up-ios-17-outlined-32.png" alt="Reload">
+        </a>
+    </header>
+    <!-- <div>
+        <img src="img/banner_5lynuoc.jpg" alt="" width="100%">
+    </div> -->
+
+    <main>
+        <div class="hero-thuc-don">
+            <div class="banner-thuc-don"></div>
+
+            <div class="hero-thuc-don-text">
+                <h1>Thực Đơn Gong Cha</h1>
+                <h2>Đa dạng các dòng trà, topping và công thức đặc trưng. Tùy chỉnh đường đá theo gu, uống là ghiền.
+                </h2>
+            </div>
+        </div>
+
+
+        <div class="nodeco">
+            <a href="index.html"><i class="fa-solid fa-house"></i> <span>Trang chủ</span></a>
+            <span>/ Thực đơn</span>
+        </div>
+        <div>
+            <ul class="ul">
+                <li><a href="#kem"><span><i class="fa-solid fa-ice-cream thuc-don-icon"></i></span>Kem</a></li>
+                <li><a href="#tratraicay"><span><i class="fa-solid fa-lemon thuc-don-icon"></i></span>Trà trái cây</a>
+                </li>
+                <li><a href="#okinawa"><span><i class="fa-solid fa-mug-hot thuc-don-icon"></i></span>Okinawa</a></li>
+                <li><a href="#latteseries"><span><i class="fa-solid fa-martini-glass thuc-don-icon"></i></span>Latte
+                        Series</a></li>
+                <li><a href="#dacsiet"><span><i class="fa-solid fa-star thuc-don-icon"></i></span>Đặc biệt</a></li>
+                <li><a href="#trasua"><span><i class="fa-solid fa-glass-water thuc-don-icon"></i></span>Trà sữa</a></li>
+                <li><a href="#tranguyenchat"><span><i class="fa-solid fa-leaf thuc-don-icon"></i></span>Trà nguyên
+                        chất</a></li>
+                <li><a href="#sangtao"><span><i class="fa-solid fa-lightbulb thuc-don-icon"></i></span>Sáng tạo</a></li>
+                <li><a href="#daxay"><span><i class="fa-solid fa-blender thuc-don-icon"></i></span>Đá xay</a></li>
+                <li><a href="#topping"><span><i class="fa-solid fa-circle-plus thuc-don-icon"></i></span>Topping</a>
+                </li>
+            </ul>
+        </div>
+        <br><br>
+        <div class="menu-block" id="kem">
+            <input type="checkbox" id="toggle-kem" class="toggle-thuc-don">
+            <div class="menu-name"><span><i class="fa-solid fa-ice-cream thuc-don-icon"></i></span>Kem</div>
+            <div class="menu-row">
+                <div class="menu-item">
+                    <img src="img/kem-tc.png" alt="">
+                    <h3>Kem Trà Sữa & Trân Châu Đen</h3>
+                    <div>35.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/kem.png" alt="">
+                    <h3>Kem Trà Sữa</h3>
+                    <div>30.000đ</div>
+                </div>
+
+            </div>
+            <div class="menu-row thuc-don-more"></div>
+            <label for="toggle-kem" class="xem-them-thuc-don"></label>
+        </div>
+        <div class="menu-block" id="tratraicay">
+            <input type="checkbox" id="toggle-tratraicay" class="toggle-thuc-don">
+            <div class="menu-name"><span><i class="fa-solid fa-lemon thuc-don-icon"></i></span>Trà Trái Cây</div>
+            <div class="menu-row">
+                <div class="menu-item">
+                    <img src="img/ALISAN-TRÁI-CÂY.png" alt="">
+                    <h3>Trà Alisan Trái Cây</h3>
+                    <div>M: 54.000đ</div>
+                    <div>L: 62.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Chanh-Aiyu-trân-châu-trắng-2.png" alt="">
+                    <h3>Chanh Ai-yu và Trân Châu Trắng</h3>
+                    <div>M: 52.000đ</div>
+                    <div>L: 60.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Đào-hồng-mận-hột-é-1.png" alt="">
+                    <h3>Đào Hồng Mận Hạt É</h3>
+                    <div>M: 54.000đ</div>
+                    <div>L: 62.000đ</div>
+                </div>
+            </div>
+            <div class="menu-row thuc-don-more">
+                <div class="menu-item">
+                    <img src="img/Oolong-vải-2.png" alt="">
+                    <h3>Trà Oolong Vải</h3>
+                    <div>M: 54.000đ</div>
+                    <div>L: 62.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Alisan-vải-2.png" alt="">
+                    <h3>Trà Alisan Vải</h3>
+                    <div>M: 54.000đ</div>
+                    <div>L: 62.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Xanh-đào-2.png" alt="">
+                    <h3>Trà Xanh Đào</h3>
+                    <div>M: 54.000đ</div>
+                    <div>L: 62.000đ</div>
+                    <div>Nóng: 54.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Oolong-vải-2.png" alt="">
+                    <h3>Trà Oolong Vải</h3>
+                    <div>M: 54.000đ</div>
+                    <div>L: 62.000đ</div>
+                    <div>Nóng: 54.000đ</div>
+                </div>
+            </div>
+
+            <label for="toggle-tratraicay" class="xem-them-thuc-don"></label>
+        </div>
+
+
+        <div class="menu-block" id="okinawa">
+            <input type="checkbox" id="toggle-okinawa" class="toggle-thuc-don">
+            <div class="menu-name"><span><i class="fa-solid fa-mug-hot thuc-don-icon"></i></span>Okinawa</div>
+            <div class="menu-row">
+                <div class="menu-item">
+                    <img src="img/Okinawa-Milk-Foam-Smoothie.png" alt="">
+                    <h3>Trà Sữa Okinawa Oreo</h3>
+                    <div>S: 57.000đ</div>
+                    <div>M: 62.000đ</div>
+                    <div>L: 70.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Okinawa-Oreo-Cream-Milk-Tea.png" alt="">
+                    <h3>Okinawa Kem Sữa Đá Xay</h3>
+                    <div>M: 70.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Hinh-Web-OKINAWA-TRÀ-SỮA.png" alt="">
+                    <h3>Trà Sữa Trà Đen/ Oolong/ Earl Grey Okinawa</h3>
+                    <div>S: 57.000đ</div>
+                    <div>M: 62.000đ</div>
+                    <div>L: 70.000đ</div>
+                </div>
+            </div>
+            <div class="menu-row thuc-don-more">
+                <div class="menu-item">
+                    <img src="img/Hinh-Web-OKINAWA-SUA-TUOI.png" alt="">
+                    <h3>Sữa Tươi Okinawa</h3>
+                    <div>S: 52.000đ</div>
+                    <div>M: 57.000đ</div>
+                    <div>L: 65.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Hinh-Web-OKINAWA-LATTE.png" alt="">
+                    <h3>Okinawa Latte</h3>
+                    <div>S: 57.000đ</div>
+                    <div>M: 65.000đ</div>
+                    <div>L: 63.000đ</div>
+                    <div>Nóng: 57.000đ</div>
+                </div>
+
+            </div>
+            <label for="toggle-okinawa" class="xem-them-thuc-don"></label>
+        </div>
+
+
+
+        <div class="menu-block" id="latteseries">
+            <input type="checkbox" id="toggle-latteseries" class="toggle-thuc-don">
+            <div class="menu-name"><span><i class="fa-solid fa-martini-glass thuc-don-icon"></i></span>Latte Series
+            </div>
+            <div class="menu-row">
+                <div class="menu-item">
+                    <img src="img/MATCHA-LATTE-new-4.png" alt="">
+                    <h3>Matcha Latte</h3>
+                    <div>M: 59.000đ</div>
+                    <div>L: 67.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Strawberry-Earl-grey-latte.png" alt="">
+                    <h3>Dâu Latte</h3>
+                    <div>M: 62.000đ</div>
+                    <div>L: 70.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Mango-Matcha-Latte.png" alt="">
+                    <h3>Matcha Latte Xoài</h3>
+                    <div>M: 69.000đ</div>
+                </div>
+            </div>
+            <div class="menu-row thuc-don-more"></div>
+            <label for="toggle-latteseries" class="xem-them-thuc-don"></label>
+        </div>
+
+        <div class="menu-block" id="dacsiet">
+            <input type="checkbox" id="toggle-dacbiet" class="toggle-thuc-don">
+            <div class="menu-name"><span><i class="fa-solid fa-star thuc-don-icon"></i></span>Thức uống đặc biệt GongCha
+            </div>
+            <div class="menu-row">
+                <div class="menu-item">
+                    <img src="img/MANGO-SOGO-WEB.png" alt="">
+                    <h3>Mango Sago</h3>
+                    <div>M: 70.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Trà-Bí-Đao-Milkfoam-2.png" alt="">
+                    <h3>Trà Bí Đao Gong Cha</h3>
+                    <div>M: 56.000đ</div>
+                    <div>L: 64.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Trà-Oolong-Milkfoam-3.png" alt="">
+                    <h3>Trà Oolong Gong Cha</h3>
+                    <div>M: 56.000đ</div>
+                    <div>L: 64.000đ</div>
+                    <div>Nóng: 56.000đ</div>
+                </div>
+            </div>
+
+            <div class="menu-row thuc-don-more">
+                <div class="menu-item">
+                    <img src="img/Trà-Alisan-Milkfoam-2.png" alt="">
+                    <h3>Trà Alisan Gong Cha</h3>
+                    <div>M: 56.000đ</div>
+                    <div>L: 64.000đ</div>
+                    <div>Nóng: 56.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Trà-Đen-Milkfoam-2.png" alt="">
+                    <h3>Trà Đen Gong Cha</h3>
+                    <div>M: 52.000đ</div>
+                    <div>L: 60.000đ</div>
+                    <div>Nóng: 52.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Trà-xanh-GC.png" alt="">
+                    <h3>Trà Xanh Gong Cha</h3>
+                    <div>M: 52.000đ</div>
+                    <div>L: 60.000đ</div>
+                    <div>Nóng: 52.000đ</div>
+                </div>
+            </div>
+
+
+            <label for="toggle-dacbiet" class="xem-them-thuc-don"></label>
+        </div>
+
+
+        <div class="menu-block" id="trasua"><input type="checkbox" id="toggle-trasua" class="toggle-thuc-don">
+            <div class="menu-name"><span><i class="fa-solid fa-glass-water thuc-don-icon"></i></span>Trà sữa</div>
+            <div class="menu-row">
+                <div class="menu-item">
+                    <img src="img/STAWBERRY-8.png" alt="">
+                    <h3>Strawberry White Choco</h3>
+                    <div>M: 70.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/OKINAWA-8.png" alt="">
+                    <h3>Matcha Okinawa</h3>
+                    <div>M: 65.000đ</div>
+                    <div>L: 75.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Tra-sua-Earl-Grey-Carvia_web.png" alt="">
+                    <h3>Trà Sữa Caviar Cream Earl Grey</h3>
+                    <div>M: 65.000đ</div>
+                    <div>L: 73.000đ</div>
+                    <div>Nóng: 56.000đ</div>
+                </div>
+            </div>
+            <div class="menu-row thuc-don-more">
+                <div class="menu-item">
+                    <img src="img/Trà-sữa-Trân-châu-đen-1.png" alt="">
+                    <h3>Trà Sữa Trân Châu Đen</h3>
+                    <div>S: 47.000đ</div>
+                    <div>M: 55.000đ</div>
+                    <div>L: 63.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Trà-sữa-Hokkaido-2.png" alt="">
+                    <h3>Trà Sữa Hokkaido</h3>
+                    <div>S: 48.000đ</div>
+                    <div>M: 53.000đ</div>
+                    <div>L: 61.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Trà-sữa-sương-sáo.png" alt="">
+                    <h3>Trà Sữa Sương Sáo</h3>
+                    <div>M: 53.000đ</div>
+                    <div>L: 61.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Trà-sữa-Oolong-2.png" alt="">
+                    <h3>Trà Sữa Oolong</h3>
+                    <div>S: 48.000đ</div>
+                    <div>M: 53.000đ</div>
+                    <div>L: 61.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Trà-sữa-trà-đen-3.png" alt="">
+                    <h3>Trà Sữa Trà Đen</h3>
+                    <div>S: 48.000đ</div>
+                    <div>M: 53.000đ</div>
+                    <div>L: 61.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Trà-sữa-trà-xanh-1.png" alt="">
+                    <h3>Trà Sữa Trà Xanh</h3>
+                    <div>S: 48.000đ</div>
+                    <div>M: 53.000đ</div>
+                    <div>L: 61.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Trà-sữa-Khoai-môn-2.png" alt="">
+                    <h3>Trà Sữa Khoai Môn</h3>
+                    <div>S: 51.000đ</div>
+                    <div>M: 59.000đ</div>
+                    <div>L: 57.000đ</div>
+                    <div>Nóng: 59.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Tra-sua-Earl-Grey.png" alt="">
+                    <h3>Trà Sữa Earl Grey</h3>
+                    <div>S: 48.000đ</div>
+                    <div>M: 53.000đ</div>
+                    <div>L: 61.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Tra-Sua-Dao.png" alt="">
+                    <h3>Trà Sữa Đào</h3>
+                    <div>M: 62.000đ</div>
+                    <div>L: 70.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Tra-Sua-Xoai.png" alt="">
+                    <h3>Trà Sữa Xoài</h3>
+                    <div>M: 62.000đ</div>
+                    <div>L: 70.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Trà-sữa-Oolong-3J-2.png" alt="">
+                    <h3>Trà sữa Oolong 3J</h3>
+                    <div>M: 62.000đ</div>
+                    <div>L: 70.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Trà-sữa-Pudding-đậu-đỏ-2.png" alt="">
+                    <h3>Trà Sữa Pudding Đậu Đỏ</h3>
+                    <div>M: 56.000đ</div>
+                    <div>L: 64.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Trà-sữa-Chocolate-2.png" alt="">
+                    <h3>Trà Sữa Chocolate</h3>
+                    <div>M: 56.000đ</div>
+                    <div>L: 64.000đ</div>
+                </div>
+            </div>
+            <label for="toggle-trasua" class="xem-them-thuc-don"></label>
+        </div>
+
+
+        <div class="menu-block" id="tranguyenchat">
+            <input type="checkbox" id="toggle-tranguyenchat" class="toggle-thuc-don">
+            <div class="menu-name"><span><i class="fa-solid fa-leaf thuc-don-icon"></i></span>Trà nguyên chất</div>
+            <div class="menu-row">
+                <div class="menu-item">
+                    <img src="img/Trà-Bí-Đao-2.png" alt="">
+                    <h3>Trà Bí Đao</h3>
+                    <div>M: 45.000đ</div>
+                    <div>L: 53.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Trà-Alisan-2.png" alt="">
+                    <h3>Trà Alisan</h3>
+                    <div>M: 45.000đ</div>
+                    <div>L: 53.000đ</div>
+                    <div>Nóng: 45.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Trà-Oolong-2.png" alt="">
+                    <h3>Trà Oolong</h3>
+                    <div>M: 45.000đ</div>
+                    <div>L: 53.000đ</div>
+                    <div>Nóng: 45.000đ</div>
+                </div>
+            </div>
+            <div class="menu-row thuc-don-more">
+                <div class="menu-item">
+                    <img src="img/Trà-Đen-2.png" alt="">
+                    <h3>Trà Đen</h3>
+                    <div>M: 42.000đ</div>
+                    <div>L: 50.000đ</div>
+                    <div>Nóng: 42.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Trà-Xanh-2.png" alt="">
+                    <h3>Trà Xanh</h3>
+                    <div>M: 42.000đ</div>
+                    <div>L: 50.000đ</div>
+                    <div>Nóng: 42.000đ</div>
+                </div>
+
+            </div>
+            <label for="toggle-tranguyenchat" class="xem-them-thuc-don"></label>
+        </div>
+
+
+        <div class="menu-block" id="sangtao">
+            <input type="checkbox" id="toggle-sangtao" class="toggle-thuc-don">
+            <div class="menu-name"><span><i class="fa-solid fa-lightbulb thuc-don-icon"></i></span>Thức uống sáng tạo
+            </div>
+            <div class="menu-row">
+                <div class="menu-item">
+                    <img src="img/TRA-XANH-BAP.png" alt="">
+                    <h3>Trà Xanh Kem Bắp Lá Nếp</h3>
+                    <div>M: 65.000đ</div>
+                    <div>L: 75.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/MATCHA-BAP.png" alt="">
+                    <h3>Bắp Ngọt Matcha Sữa</h3>
+                    <div>M: 68.000đ</div>
+                    <div>L: 78.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/TS-BAP.png" alt="">
+                    <h3>Xanh Sữa Bắp Ngọt Lá Nếp</h3>
+                    <div>M: 65.000đ</div>
+                    <div>L: 75.000đ</div>
+                </div>
+            </div>
+            <div class="menu-row thuc-don-more">
+                <div class="menu-item">
+                    <img src="img/Tra-sua-Matcha.png" alt="">
+                    <h3>Trà Sữa Matcha</h3>
+                    <div>M: 61.000đ</div>
+                    <div>L: 69.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Tra-Xanh-Dao.png" alt="">
+                    <h3>Trà Xanh Đào</h3>
+                    <div>M: 54.000đ</div>
+                    <div>L: 62.000đ</div>
+                </div>
+            </div>
+            <label for="toggle-sangtao" class="xem-them-thuc-don"></label>
+        </div>
+
+
+        <div class="menu-block" id="daxay">
+            <input type="checkbox" id="toggle-daxay" class="toggle-thuc-don">
+            <div class="menu-name"><span><i class="fa-solid fa-blender thuc-don-icon"></i></span>Thức uống đá xay</div>
+            <div class="menu-row">
+                <div class="menu-item">
+                    <img src="img/Yakult-Dao-Da-Xay.png" alt="">
+                    <h3>Yakult Đào Đá Xay</h3>
+                    <div>M: 68.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Okinawa-Oreo-Cream-Milk-Tea.png" alt="">
+                    <h3>Okinawa Kem Sữa Đá Xay</h3>
+                    <div>M: 70.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Strawberry-Oreo-Smoothie.png" alt="">
+                    <h3>Strawberry Oreo Smoothie</h3>
+                    <div>M: 68.000đ</div>
+                </div>
+            </div>
+
+
+            <div class="menu-row thuc-don-more">
+                <div class="menu-item">
+                    <img src="img/socola.png" alt="">
+                    <h3>Chocolate Đá Xay</h3>
+                    <div>M: 63.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/khoai-mon.png" alt="">
+                    <h3>Matcha Đá Xay</h3>
+                    <div>M: 68.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Matcha-đá-xay-2.png" alt="">
+                    <h3>Strawberry Oreo Smoothie</h3>
+                    <div>M: 70.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/xoai.png" alt="">
+                    <h3>Xoài Đá Xay</h3>
+                    <div>M: 65.000đ</div>
+                </div>
+            </div>
+
+            <label for="toggle-daxay" class="xem-them-thuc-don"></label>
+        </div>
+
+
+        <div class="menu-block" id="topping">
+            <input type="checkbox" id="toggle-topping" class="toggle-thuc-don">
+            <div class="menu-name"><span><i class="fa-solid fa-circle-plus thuc-don-icon"></i></span>Topping</div>
+            <div class="menu-row">
+                <div class="menu-item">
+                    <img src="img/Kem-Sữa.png" alt="">
+                    <h3>Kem Sữa</h3>
+                    <div>20.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Trân-Châu-Đen.png" alt="">
+                    <h3>Trân Châu Đen</h3>
+                    <div>15.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Trân-Châu-Trắng.png" alt="">
+                    <h3>Trân Châu Trắng</h3>
+                    <div>15.000đ</div>
+                </div>
+
+            </div>
+            <div class="menu-row thuc-don-more">
+                <div class="menu-item">
+                    <img src="img/Đậu-Đỏ.png" alt="">
+                    <h3>Đậu Đỏ</h3>
+                    <div>15.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Sương-sáo.png" alt="">
+                    <h3>Sương Sáo</h3>
+                    <div>15.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/Thạch-Dừa.png" alt="">
+                    <h3>Thạch Dừa</h3>
+                    <div>15.000đ</div>
+                </div>
+                <div class="menu-item">
+                    <img src="img/pudding.png" alt="">
+                    <h3>Pudding</h3>
+                    <div>15.000đ</div>
+                </div>
+            </div>
+            <label for="toggle-topping" class="xem-them-thuc-don"></label>
+        </div>
+    </main>
+    <footer>
+
+        <div>
+            <div class="footerlogo">
+                <img src="img/logo-footer.png" alt="" width="50%">
+            </div>
+            <div>
+                <div class="menu-but-footer">
+                    <a href="gioithieu.html">Giới thiệu</a>
+                    <a href="tintucuudai.html">Tin tức & Ưu đãi</a>
+                    <a href="thucdon.html">Thực đơn</a>
+                    <a href="store.html">Cửa hàng</a>
+                    <a href="lienhe.html">Liên hệ</a>
+                </div>
+                <br>
+                <div class="menu-but-footer">
+                    <a href="">&#9993;info@gongcha.com.vn</a>
+                    <a href="https://www.facebook.com/Vietnam.GongCha"><i
+                            class="fa-brands fa-facebook facebook-icon"></i></a>
+                    <a href="https://www.instagram.com/gongchavietnam/"><i
+                            class="fa-brands fa-square-instagram instagram-icon"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

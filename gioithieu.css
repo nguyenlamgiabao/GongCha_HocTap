@@ -1,0 +1,356 @@
+.gioithieugongcha {
+
+    overflow: hidden;
+
+
+    width: 80%;
+    display: block;
+    margin: 0 auto 40px;
+    padding: 1rem 1rem;
+}
+
+
+.khung-gia-tri-cot-loi {
+    background-color: rgb(255, 250, 240);
+    padding: 30px;
+    margin: auto;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.25s ease;
+    width: 100%;
+
+}
+
+.khung-gia-tri-cot-loi:hover {
+    /* transform: translateY(-4px); */
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+
+}
+
+.khung-gia-tri-cot-loi h2 {
+    text-align: center;
+    color: #c9a24d;
+}
+
+
+
+.box-gia-tri-cot-loi {
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    grid-template-columns: 1fr 1fr 1fr;
+
+    min-height: 50vh;
+
+}
+
+.box-gia-tri-cot-loi div {
+    padding: 4rem 2rem;
+    width: 350px;
+    transition: 0.25s ease;
+    background-color: white;
+    margin: 2rem auto;
+}
+
+.box-gia-tri-cot-loi div:hover {
+    background-color: rgb(255, 250, 240);
+    box-shadow: 1px 1px 60px rgba(0, 0, 0, 0.15);
+    border-radius: 12px;
+    transform: translateY(-5px);
+}
+
+.box-gia-tri-cot-loi div:hover .gioi-thieu-book-icon {
+    transform: rotate(15deg) scale(1.05);
+    text-shadow: 0px 1px 8px rgba(185, 161, 74, 0.65);
+}
+
+.box-gia-tri-cot-loi p {
+    color: #3b2f2f;
+}
+
+.box-gia-tri-cot-loi p,
+.box-gia-tri-cot-loi h2 {
+    text-align: justify;
+    text-justify: inter-word;
+    margin: 1rem auto;
+}
+
+
+
+.box-gia-tri-cot-loi img {
+    width: 2rem;
+}
+
+.box-gia-tri-cot-loi-img-center {
+
+
+    width: 100%;
+    height: 100%;
+}
+
+.box-gia-tri-cot-loi-img {
+    text-align: center;
+}
+
+.table1 {
+    border: none;
+    border-collapse: collapse;
+    border-spacing: 0px;
+}
+
+.table1 td {
+    padding: 10px;
+}
+
+.khung-gioi-thieu-xuat-xu {
+    padding: 16px 20px;
+    background-color: white;
+    margin: 1rem auto;
+    min-height: 30vh;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    border-radius: 12px;
+    width: 100%;
+    transition: 0.25s ease;
+    border-top: 4px solid #c9a24d;
+}
+
+.khung-gioi-thieu-xuat-xu:hover {
+    box-shadow: 0 6px 30px rgba(0, 0, 0, 0.2);
+    transform: translateY(-4px);
+}
+
+.khung-gioi-thieu-xuat-xu p,
+.khung-gioi-thieu-xuat-xu h2 {
+
+    margin: 2rem auto;
+}
+
+.khung-gioi-thieu-xuat-xu h2 {
+    color: #c9a24d;
+    font-weight: bold;
+}
+
+.khung-gioi-thieu-xuat-xu p {
+    color: #3b2f2f;
+}
+
+.gioi-thieu-book-icon {
+    color: #c9a24d;
+    font-size: 2rem;
+    text-shadow: 0px 1px 8px rgba(0, 0, 0, 0.15);
+    transition: 0.25s ease;
+}
+
+.khung-gioi-thieu-xuat-xu:hover .gioi-thieu-book-icon {
+    transform: rotate(15deg);
+    text-shadow: 0px 1px 8px rgba(185, 161, 74, 0.65);
+}
+
+.khung-gong-cha-vn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 1rem auto;
+    flex-wrap: wrap;
+    min-height: 70vh;
+
+    background-color: rgb(255, 255, 255);
+    padding: 1rem;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    transition: 0.25s ease;
+}
+
+.khung-gong-cha-vn:hover {
+    box-shadow: 0 6px 30px rgba(0, 0, 0, 0.2);
+    transform: translateY(-4px);
+}
+
+.khung-gong-cha-vn:hover .gioi-thieu-book-icon {
+    transform: rotate(15deg);
+    text-shadow: 0px 1px 8px rgba(185, 161, 74, 0.65);
+}
+
+.khung-gong-cha-vn div {
+    width: 550px;
+}
+
+.khung-gong-cha-vn h2,
+.khung-gong-cha-vn p {
+    padding: 10px;
+    transition: 0.25s ease;
+}
+
+.khung-gong-cha-vn img {
+    border-radius: 12px;
+    transition: 0.25s ease;
+}
+
+.khung-gong-cha-vn-img {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.khung-gong-cha-vn:hover img {
+    transform: scale(1.05);
+}
+
+.khung-gong-cha-vn h2 {
+    color: #c9a24d;
+    font-weight: bold;
+}
+
+.khung-gong-cha-vn p {
+    color: #3b2f2f;
+}
+
+.hero-gioi-thieu {
+    min-height: 90vh;
+    width: 100%;
+    position: relative;
+}
+
+.hero-gioi-thieu::after {
+    position: absolute;
+    z-index: 1;
+    background-color: rgba(0, 0, 0, 0.4);
+    content: "";
+    width: 100%;
+    height: 100%;
+}
+
+.hero-gioi-thieu-text {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    /* text-align: center; */
+    /* position: relative; */
+    padding-left: 10%;
+
+    position: absolute;
+    z-index: 2;
+
+    animation: left_to_right 1s ease;
+}
+
+.hero-gioi-thieu-text h1 {
+    color: #ffffff;
+    font-weight: 500;
+    font-size: 2rem;
+    line-height: 3rem;
+    font-family: 'My Soul', cursive;
+    letter-spacing: 0.2rem;
+
+    animation: left_to_right 1s ease;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.hero-gioi-thieu-text h2 {
+    color: #c9a24d;
+    font-weight: 500;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-family: 'My Soul', cursive;
+    letter-spacing: 0.2rem;
+
+    animation: left_to_right 1s ease;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.9);
+}
+
+.banner-gioi-thieu {
+    z-index: 1;
+    /* inset: 0; */
+    position: absolute;
+    width: 100%;
+    height: 100%;
+
+    background-image: url("img/bg-qua-trinh-phat-trien.jpg");
+    background-size: cover;
+    /* ảnh phủ kín */
+    background-position: center;
+}
+
+
+@media (max-width:1200px) {
+    .gioithieugongcha {
+        width: 100%;
+    }
+
+    .box-gia-tri-cot-loi {
+        display: grid;
+        align-items: start;
+        justify-content: center;
+        grid-template-columns: 1fr;
+        min-height: 100vh;
+    }
+
+    .box-gia-tri-cot-loi div {
+        width: 100%;
+        margin: 2rem auto;
+    }
+
+    /* .khung-gioi-thieu-xuat-xu
+{
+    margin
+} */
+
+    .khung-gong-cha-vn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .khung-gong-cha-vn img {
+        padding: 0;
+    }
+
+    .khung-gia-tri-cot-loi {
+        width: 100%;
+    }
+
+    .khung-gioi-thieu-xuat-xu {
+        width: 100%;
+    }
+}
+
+
+.hanhtrinhphattrien {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.hanhtrinhphattrien:hover .gioi-thieu-book-icon {
+    transform: rotate(15deg) scale(1.1);
+
+}
+
+.hanhtrinhphattrien:hover h2 {
+    text-shadow: 1px 1px 8px rgba(185, 161, 74, 0.65);
+}
+
+.hanhtrinhphattrien:hover h2,
+.hanhtrinhphattrien:hover p {
+    transform: translateY(-5px);
+}
+
+.hanhtrinhphattrien h2 {
+    color: #c9a24d;
+    font-size: 1.5rem;
+    line-height: 2;
+    text-shadow: 1px 1px 8px rgba(0, 0, 0, 0.15);
+    transition: 0.25s ease;
+}
+
+.hanhtrinhphattrien p {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    text-shadow: 1px 1px 8px rgba(0, 0, 0, 0.08);
+    transition: 0.25s ease;
+}

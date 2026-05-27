@@ -1,0 +1,131 @@
+.adsbox {
+    display: flex;
+    gap: 20px;
+    margin: 50px auto;
+    width: 80%;
+    flex-wrap: wrap;
+    min-height: 70vh;
+}
+
+.card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.25s ease;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    width: 333px;
+    margin: 5px auto;
+    cursor: pointer;
+}
+
+.card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.25s ease;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    height: 220px;
+    transition: 0.3s ease;
+}
+
+.card:hover img {
+    transform: scale(1.05);
+}
+
+.card p {
+    margin: 10px 30px 20px;
+    color: #3b2f2f;
+}
+
+.card h2 {
+    color: #c9a24d;
+    font-size: 1.1rem;
+    line-height: 1.4;
+    font-weight: bold;
+    margin: 10px 30px;
+}
+
+.banner-tin-tuc-uu-dai {
+    z-index: 0;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+
+    background-image: url("img/banner-tintuc-uudai.png");
+    background-size: cover;
+    /* ảnh phủ kín */
+    background-position: center;
+    /* căn giữa */
+    /* background-repeat: no-repeat; */
+
+
+
+    /* text-align: center; */
+    /* position: relative; */
+
+}
+
+.hero-uu-dai {
+    min-height: 90vh;
+    width: 100%;
+    position: relative;
+}
+
+.hero-uu-dai::after {
+    content: "";
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 1;
+    position: absolute;
+}
+
+.hero-uu-dai-text {
+    position: absolute;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    align-items: start;
+    padding-left: 10%;
+
+
+    animation: left_to_right 1s ease;
+}
+
+.hero-uu-dai-text h1 {
+    color: #ffffff;
+    font-weight: 500;
+    font-size: 2rem;
+    line-height: 3rem;
+    font-family: 'My Soul', cursive;
+    letter-spacing: 0.2rem;
+
+    animation: left_to_right 1s ease;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.hero-uu-dai-text h2 {
+    color: #c9a24d;
+    font-weight: 500;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-family: 'My Soul', cursive;
+    letter-spacing: 0.2rem;
+
+    animation: left_to_right 1s ease;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}

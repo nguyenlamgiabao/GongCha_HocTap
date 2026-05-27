@@ -1,0 +1,336 @@
+.ul {
+    list-style: none;
+    /* padding-left: 0; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    animation: up_to_down 1s ease;
+    background-color: white;
+    padding: 3rem 1rem;
+}
+
+@media (max-width:1200px) {
+    .ul {
+        justify-content: left;
+    }
+}
+
+.ul li a {
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.7rem;
+    color: #3b2f2f;
+    transition: 0.25s ease;
+    position: relative;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.thuc-don-icon {
+    font-size: 1.3rem;
+    transition: 0.25s ease;
+}
+
+.ul li a:hover {
+    color: #b8933f;
+    transform: translateY(-4px);
+    background-color: #c9a24d2b;
+}
+
+.ul li a:hover .thuc-don-icon {
+    transform: scale(1.1);
+}
+
+.ul li a:active {
+    font-size: 1.2rem;
+    transform: translateY(-3px);
+}
+
+.ul li a::before {
+    content: "";
+    position: absolute;
+    /* left: 50%; */
+    bottom: -0;
+    width: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #6fbf8f, #c9a24d);
+    transition: 0.25s ease;
+}
+
+.ul li a:hover::before {
+    width: 100%
+}
+
+.menu-block {
+    /* margin-bottom: 30px; */
+    width: 70%;
+    display: block;
+    margin: 0 auto 30px;
+    text-align: center;
+}
+
+.menu-block:hover .menu-name {
+    color: #c9a24d;
+}
+
+.menu-name {
+    /* background-color: #f6efe5; */
+    width: 100%;
+    /* height: 3px; */
+    color: #3b2f2f;
+    font-size: 1.1rem;
+    padding: 10px 16px;
+    letter-spacing: 0.05rem;
+    font-weight: bold;
+    text-align: center;
+    transition: 0.25s ease;
+    animation: up_to_down 1s ease;
+
+    position: relative;
+    display: flex;
+    flex-direction: column;
+
+
+}
+
+.menu-name::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 3px;
+    width: 100%;
+    background: linear-gradient(90deg, #b8943f00, #6fbf8f79, #b8933f, #6fbf8f79, #b8943f00);
+}
+
+
+/* .menu-name::before {
+    content: "";
+    left: 0;
+    top: 0;
+    width: 0;
+    height: 100%;
+    position: absolute;
+}
+
+.menu-name:hover::before {
+    animation: border_border_animation 0.5s ease forwards;
+} */
+
+.menu-row {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+
+.menu-item {
+    width: 280px;
+    min-height: 340px;
+    padding-bottom: 1rem;
+    position: relative;
+    transition: all 0.4s ease;
+    overflow: hidden;
+
+    animation: up_to_down 1s ease;
+    margin: 3rem 0;
+    padding: 1rem;
+    border-radius: 15px;
+}
+
+.menu-item div {
+    font-weight: bold;
+    color: #6b4f1d;
+    margin-top: 4px;
+    font-size: 0.95rem;
+}
+
+.menu-item img {
+    width: 250px;
+    transition: 0.4s ease;
+}
+
+/* 
+.menu-item::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 3px;
+    width: 0%;
+    background-color: #6fbf8f;
+
+    transition: 0.4s ease;
+}
+
+.menu-item:hover::before {
+    width: 100%;
+    left: 0;
+    background: linear-gradient(90deg, #6fbf8f, #c9a24d);
+} */
+
+.menu-item:hover {
+    background: linear-gradient(90deg, rgb(255, 249, 206), rgba(212, 255, 253, 0.814));
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    transform: translateY(-1rem);
+}
+
+.menu-item:hover img {
+    /* animation: menu-item-img-bigger 0.8s ease forwards; */
+    transform: scale(1.08);
+    opacity: 0.9;
+}
+
+@keyframes menu-item-img-bigger {
+    0% {}
+
+    50% {
+        transform: scale(1.1);
+        opacity: 0.7;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+.menu-item h3 {
+    color: #3b2f2f;
+}
+
+.banner-thuc-don {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+
+    background-image: url("img/banner_5lynuoc.jpg");
+    background-size: cover;
+    /* ảnh phủ kín */
+    background-position: center;
+    /* căn giữa */
+    /* background-repeat: no-repeat; */
+
+
+    /* text-align: center; */
+    /* position: relative; */
+
+    z-index: 0;
+}
+
+.hero-thuc-don {
+    position: relative;
+    min-height: 90vh;
+    z-index: 1;
+}
+
+.hero-thuc-don::after {
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    z-index: 1;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.hero-thuc-don-text {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    width: 100%;
+    height: 100%;
+    padding-left: 10%;
+
+    z-index: 2;
+
+
+    animation: left_to_right 1s ease;
+}
+
+.hero-thuc-don-text h1 {
+    color: #ffffff;
+    font-weight: 500;
+    font-size: 2rem;
+    line-height: 3rem;
+    font-family: 'My Soul', cursive;
+    letter-spacing: 0.2rem;
+
+    animation: left_to_right 1s ease;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.hero-thuc-don-text h2 {
+    color: #c9a24d;
+    font-weight: 500;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-family: 'My Soul', cursive;
+    letter-spacing: 0.2rem;
+
+    animation: left_to_right 1s ease;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+
+
+.xem-them-thuc-don {
+    padding: 1rem;
+    /* border: 1px solid #3b2f2f; */
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    background-color: #c9a145;
+    cursor: pointer;
+    font-size: 1rem;
+    color: #3b2f2f;
+    font-weight: bold;
+    /* width: 10rem; */
+    line-height: 1.5rem;
+    margin: auto;
+    margin-top: 1rem;
+
+    border-radius: 7px;
+    user-select: none;
+    text-decoration: none;
+    color: #3b2f2f;
+
+    margin-top: 2rem;
+    transition: 0.25s ease;
+}
+
+.xem-them-thuc-don:hover {
+    background-color: #b8933f;
+}
+
+.xem-them-thuc-don:active {
+    background-color: #a78639;
+
+    padding: 1rem 1.4rem;
+}
+
+.toggle-thuc-don {
+    display: none;
+}
+
+.thuc-don-more {
+    display: none;
+    margin-top: 12px;
+    transition: 1s ease;
+}
+
+.toggle-thuc-don:checked~.thuc-don-more {
+    display: flex;
+}
+
+
+.xem-them-thuc-don::after {
+    content: "Xem thêm";
+}
+
+.toggle-thuc-don:checked~.xem-them-thuc-don::after {
+    content: "Thu gọn";
+}

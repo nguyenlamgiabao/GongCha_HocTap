@@ -1,0 +1,36 @@
+.footer-test {
+    background: #fff9ec;
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: left;
+}
+
+/* LOGO – luôn full width */
+.footer-logo-test {
+    background: #615854;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    margin: auto;
+
+}
+
+.footer-bg-test {
+    background-color: #615854;
+}
+
+.footer-bg-content-test {
+    background-color: #fff9ec;
+}
+
+.footer-logo-test img {
+    height: 10vh;
+}
+
+
+.footer-content-test {
+    padding: 15px;
+    text-align: left;
+    font-size: 14px;
+}
